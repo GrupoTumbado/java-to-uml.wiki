@@ -1,4 +1,5 @@
 Estas instrucciones te guiarán para obtener una instancia lista para producción de Java to UML y ponerla en funcionamiento para atender a tus usuarios.
+Java to UML utiliza springboot para iniciar un servidor REST, con el cual podemos enviar y recibir información a través de un simple API.
 
 ## Requisitos previos
 
